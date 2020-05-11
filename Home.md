@@ -11,6 +11,9 @@ Da ich beim ESP8266 nur mit der Arduino-IDE arbeite, sollte auch dieses Projekt 
 ## Projektstruktur
 Die [[Vorbereitungen]] zur Nutzung der Arduino-IDE für den ESP8266 sollten abgeschlossen sein. Der [[Aufbau des Projekts]] auf Github ist auf einer eigenen Seite beschrieben.
 
+## Hardware
+[[Aufbau, schematische Darstellung und Fotos des Projekts|Hardware]]
+
 ## Status des Projekts
 Im täglichen Einsatz ist das Projekt für 868 MHz mit USB- und WLAN-Anbindung und für 433 MHz. Als Geräte sind nur FS20 und Intertechno lesend und schreibend angebunden.
 
