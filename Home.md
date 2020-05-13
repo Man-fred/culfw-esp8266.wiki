@@ -11,6 +11,8 @@ Da ich beim ESP8266 nur mit der Arduino-IDE arbeite, sollte auch dieses Projekt 
 ## Projektstruktur
 Die [[Vorbereitungen]] zur Nutzung der Arduino-IDE für den ESP8266 sollten abgeschlossen sein. Der [[Aufbau des Projekts]] auf Github ist auf einer eigenen Seite beschrieben.
 
+**Ein Hinweis: Entgegen der Einstellungen im CUNO sind WLan-SSID und -Passwort in /libraries/private.h anzugeben.**
+
 ## Hardware
 [[Aufbau, schematische Darstellung und Fotos des Projekts|Hardware]]
 
